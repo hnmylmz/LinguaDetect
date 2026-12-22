@@ -151,3 +151,18 @@ https://github.com/rspeer/wordfreq/blob/master/NOTICE.md
 ## Akademik Kullanım
 
 Bu proje eğitim ve akademik çalışma amacıyla geliştirilmiştir.
+
+## Veri Kaynakları ve Lisans Bilgileri
+
+Mozilla Common Voice kaynaklı veriler proje kapsamında filtrelenmiş ve düzenlenmiştir. Kaynak veri seti CC0-1.0 lisansına sahiptir.
+
+Wordfreq kaynaklı sözlük verileri filtrelenerek ve düzenlenerek kullanılmıştır. Wordfreq kaynaklı veri bileşenleri CC BY-SA 4.0 lisans koşullarına tabidir.
+
+- Wordfreq - Robyn Speer
+- Google Books Ngrams
+- OpenSubtitles
+- SUBTLEX - Marc Brysbaert ve çalışma arkadaşları
+- Diğer kaynak ve atıflar: https://github.com/rspeer/wordfreq/blob/master/NOTICE.md
+- Veri lisansı: https://creativecommons.org/licenses/by-sa/4.0/
+
+Bu veri lisansı proje kaynak kodunun lisansından ayrıdır.
